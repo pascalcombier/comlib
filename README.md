@@ -1,3 +1,7 @@
+> **Archived** - This project is no longer maintained and will not receive updates.
+
+---
+
 # APM
 
 APM is the package manager for the Lua distribution [ComEXE](https://github.com/pascalcombier/comexe). It comes with a curated collection of Lua-only modules &mdash; all source code, no binaries &mdash; and is still a work in progress. It offers a subset of what's available on [LuaRocks](https://luarocks.org), focused exclusively on PUC Lua 5.5. That means modules for Awesome-WM, LuaJIT, OpenResty, Kong, TeX/LaTeX, Torch, and the like have been excluded.
